@@ -2,15 +2,19 @@
   "order": [
     {
       "type": "file",
-      "path": "index.php"
+      "path": "contact.php"
     },
     {
       "type": "file",
       "path": "style.css"
     },
     {
-      "type": "file",
-      "path": "script.js"
+      "type": "image",
+      "path": "__cleanough/outputs/browser-1.png"
+    },
+    {
+      "type": "image",
+      "path": "__cleanough/outputs/browser-2.png"
     },
     {
       "type": "terminal",
@@ -18,17 +22,25 @@
     },
     {
       "type": "image",
-      "path": "__cleanough/outputs/browser-1.png"
+      "path": "__cleanough/outputs/browser-3.png"
     }
   ],
   "outputs": [
     {
+      "type": "image",
+      "path": "__cleanough/outputs/browser-1.png"
+    },
+    {
+      "type": "image",
+      "path": "__cleanough/outputs/browser-2.png"
+    },
+    {
       "type": "terminal",
       "path": "__cleanough/outputs/terminal-1.txt"
     },
     {
       "type": "image",
-      "path": "__cleanough/outputs/browser-1.png"
+      "path": "__cleanough/outputs/browser-3.png"
     }
   ]
 }

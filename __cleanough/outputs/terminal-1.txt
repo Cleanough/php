@@ -1,11 +1,13 @@
-❯ php -S 127.0.0.1:8000
-[Fri Dec 12 09:08:40 2025] PHP 8.3.24 Development Server (http://127.0.0.1:8000) started
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54866 Accepted
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54866 [200]: GET /
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54866 Closing
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54868 Accepted
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54868 [200]: GET /style.css
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54868 Closing
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54870 Accepted
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54870 [200]: GET /script.js
-[Fri Dec 12 09:08:45 2025] 127.0.0.1:54870 Closing
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55170 [200]: GET /contact.php
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55170 Closing
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55172 Accepted
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55174 Accepted
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55172 [200]: GET /style.css
+[Fri Dec 12 09:15:34 2025] 127.0.0.1:55172 Closing
+[Fri Dec 12 09:16:23 2025] Email from: Talha Mujahid <htmujahid@gmail.com>
+[Fri Dec 12 09:16:23 2025] Message: Nice Work...
+[Fri Dec 12 09:16:23 2025] 127.0.0.1:55174 [200]: POST /contact.php
+[Fri Dec 12 09:16:23 2025] 127.0.0.1:55174 Closing
+[Fri Dec 12 09:16:23 2025] 127.0.0.1:55197 Accepted
+[Fri Dec 12 09:16:23 2025] 127.0.0.1:55197 [200]: GET /style.css
+[Fri Dec 12 09:16:23 2025] 127.0.0.1:55197 Closing
