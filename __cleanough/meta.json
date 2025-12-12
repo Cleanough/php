@@ -1,0 +1,34 @@
+{
+  "order": [
+    {
+      "type": "file",
+      "path": "index.php"
+    },
+    {
+      "type": "file",
+      "path": "style.css"
+    },
+    {
+      "type": "file",
+      "path": "script.js"
+    },
+    {
+      "type": "terminal",
+      "path": "__cleanough/outputs/terminal-1.txt"
+    },
+    {
+      "type": "image",
+      "path": "__cleanough/outputs/browser-1.png"
+    }
+  ],
+  "outputs": [
+    {
+      "type": "terminal",
+      "path": "__cleanough/outputs/terminal-1.txt"
+    },
+    {
+      "type": "image",
+      "path": "__cleanough/outputs/browser-1.png"
+    }
+  ]
+}
